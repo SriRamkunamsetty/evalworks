@@ -18,7 +18,7 @@ dependencies = [
   "pyotp>=2.9,<3.0",
   "PyJWT>=2.10,<3.0",
   "email-validator>=2.2,<3.0",
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "redis>=5.2,<7",
 ]
 
